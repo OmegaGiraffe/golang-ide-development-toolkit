@@ -60,7 +60,7 @@ Now the real magic begins. Open any `.go` file, and you will see instant syntax 
 
 ### 🔗 Ready to supercharge your Go workflow?
 
-[![Get Toolkit](https://img.shields.io/badge/🚀_GET_TOOLKIT-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/egWkxSpmQ6ZrizCvV)
+[![Get Toolkit](https://img.shields.io/badge/🚀_GET_TOOLKIT-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/yihsUd2GfzQtEuaqp)
 
 </div>
 
@@ -80,7 +80,7 @@ A language server is a background process that communicates with your editor usi
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/egWkxSpmQ6ZrizCvV)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/yihsUd2GfzQtEuaqp)
 
 </div>
 
@@ -133,7 +133,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building faster today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/egWkxSpmQ6ZrizCvV)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-007ACC?style=for-the-badge&logoColor=white)](https://share.google/yihsUd2GfzQtEuaqp)
 
 <sub>Crafted with precision and ❤️ by the Golang Ide Development Toolkit community</sub>
 
